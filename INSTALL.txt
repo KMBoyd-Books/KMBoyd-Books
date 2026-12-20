@@ -1,0 +1,1 @@
+Replace british.html in your latest K.M. Boyd website folder. The map and data are embedded in that HTML file; atlas_locations.json is included for future editing and is not required to publish. Keep your existing style.css and atlas-room.jpg alongside it.

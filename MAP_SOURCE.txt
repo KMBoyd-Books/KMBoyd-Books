@@ -1,0 +1,2 @@
+GSHHG (Global Self-consistent, Hierarchical, High-resolution Geography Database) intermediate-resolution coastline via Basemap. Data developed by Paul Wessel and Walter H. F. Smith, distributed under the GNU Lesser General Public License. Source: https://www.soest.hawaii.edu/wessel/gshhs/index.html
+Coordinates for places are representative approximate points.

@@ -1,0 +1,2429 @@
+[
+  {
+    "name": "Norfolk",
+    "lat": 52.65,
+    "lon": 1.05,
+    "book": "The December House",
+    "region": "Norfolk",
+    "kind": "area",
+    "books": [
+      "The December House"
+    ],
+    "regions": [
+      "Norfolk"
+    ],
+    "id": 1,
+    "x": 598.0357142857143,
+    "y": 548.9361702127662,
+    "links": [
+      {
+        "name": "The December House",
+        "href": "books.html#december-house"
+      }
+    ]
+  },
+  {
+    "name": "The Broads",
+    "lat": 52.68,
+    "lon": 1.55,
+    "book": "The December House",
+    "region": "Norfolk",
+    "kind": "area",
+    "books": [
+      "The December House"
+    ],
+    "regions": [
+      "Norfolk"
+    ],
+    "id": 2,
+    "x": 628.3928571428572,
+    "y": 546.3829787234044,
+    "links": [
+      {
+        "name": "The December House",
+        "href": "books.html#december-house"
+      }
+    ]
+  },
+  {
+    "name": "Norwich",
+    "lat": 52.6309,
+    "lon": 1.2974,
+    "book": "The December House",
+    "region": "Norfolk",
+    "kind": "place",
+    "books": [
+      "The December House",
+      "Another Life"
+    ],
+    "regions": [
+      "Norfolk",
+      "Norwich"
+    ],
+    "id": 3,
+    "x": 613.0564285714286,
+    "y": 550.56170212766,
+    "links": [
+      {
+        "name": "The December House",
+        "href": "books.html#december-house"
+      },
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Acle",
+    "lat": 52.6377,
+    "lon": 1.5473,
+    "book": "The December House",
+    "region": "Norfolk",
+    "kind": "place",
+    "books": [
+      "The December House"
+    ],
+    "regions": [
+      "Norfolk"
+    ],
+    "id": 4,
+    "x": 628.2289285714285,
+    "y": 549.9829787234042,
+    "links": [
+      {
+        "name": "The December House",
+        "href": "books.html#december-house"
+      }
+    ]
+  },
+  {
+    "name": "Ludham",
+    "lat": 52.71,
+    "lon": 1.535,
+    "book": "The December House",
+    "region": "Norfolk",
+    "kind": "place",
+    "books": [
+      "The December House"
+    ],
+    "regions": [
+      "Norfolk"
+    ],
+    "id": 5,
+    "x": 627.4821428571429,
+    "y": 543.8297872340427,
+    "links": [
+      {
+        "name": "The December House",
+        "href": "books.html#december-house"
+      }
+    ]
+  },
+  {
+    "name": "Stalham",
+    "lat": 52.771,
+    "lon": 1.516,
+    "book": "The December House",
+    "region": "Norfolk",
+    "kind": "place",
+    "books": [
+      "The December House"
+    ],
+    "regions": [
+      "Norfolk"
+    ],
+    "id": 6,
+    "x": 626.3285714285714,
+    "y": 538.6382978723406,
+    "links": [
+      {
+        "name": "The December House",
+        "href": "books.html#december-house"
+      }
+    ]
+  },
+  {
+    "name": "Potter Heigham",
+    "lat": 52.714,
+    "lon": 1.578,
+    "book": "The December House",
+    "region": "Norfolk",
+    "kind": "place",
+    "books": [
+      "The December House"
+    ],
+    "regions": [
+      "Norfolk"
+    ],
+    "id": 7,
+    "x": 630.092857142857,
+    "y": 543.489361702128,
+    "links": [
+      {
+        "name": "The December House",
+        "href": "books.html#december-house"
+      }
+    ]
+  },
+  {
+    "name": "Great Yarmouth",
+    "lat": 52.608,
+    "lon": 1.729,
+    "book": "The December House",
+    "region": "Norfolk",
+    "kind": "place",
+    "books": [
+      "The December House"
+    ],
+    "regions": [
+      "Norfolk"
+    ],
+    "id": 8,
+    "x": 639.2607142857142,
+    "y": 552.5106382978728,
+    "links": [
+      {
+        "name": "The December House",
+        "href": "books.html#december-house"
+      }
+    ]
+  },
+  {
+    "name": "Hunstanton",
+    "lat": 52.936,
+    "lon": 0.49,
+    "book": "The December House",
+    "region": "Norfolk",
+    "kind": "place",
+    "books": [
+      "The December House"
+    ],
+    "regions": [
+      "Norfolk"
+    ],
+    "id": 9,
+    "x": 564.0357142857143,
+    "y": 524.5957446808512,
+    "links": [
+      {
+        "name": "The December House",
+        "href": "books.html#december-house"
+      }
+    ]
+  },
+  {
+    "name": "Diss",
+    "lat": 52.377,
+    "lon": 1.11,
+    "book": "The December House",
+    "region": "Norfolk",
+    "kind": "place",
+    "books": [
+      "The December House"
+    ],
+    "regions": [
+      "Norfolk"
+    ],
+    "id": 10,
+    "x": 601.6785714285714,
+    "y": 572.1702127659574,
+    "links": [
+      {
+        "name": "The December House",
+        "href": "books.html#december-house"
+      }
+    ]
+  },
+  {
+    "name": "Manchester",
+    "lat": 53.4808,
+    "lon": -2.2426,
+    "book": "The Quiet Descent",
+    "region": "Greater Manchester",
+    "kind": "place",
+    "books": [
+      "The Quiet Descent",
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Greater Manchester",
+      "Rest of the UK"
+    ],
+    "id": 11,
+    "x": 398.1278571428572,
+    "y": 478.22978723404253,
+    "links": [
+      {
+        "name": "The Quiet Descent",
+        "href": "books.html#quiet-descent"
+      },
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Hebden Bridge",
+    "lat": 53.742,
+    "lon": -2.013,
+    "book": "A National Disgrace",
+    "region": "Calder Valley",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Calder Valley"
+    ],
+    "id": 12,
+    "x": 412.0678571428572,
+    "y": 456.0000000000004,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Mytholmroyd",
+    "lat": 53.731,
+    "lon": -1.982,
+    "book": "A National Disgrace",
+    "region": "Calder Valley",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Calder Valley"
+    ],
+    "id": 13,
+    "x": 413.95,
+    "y": 456.936170212766,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Heptonstall",
+    "lat": 53.75,
+    "lon": -2.02,
+    "book": "A National Disgrace",
+    "region": "Calder Valley",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Calder Valley"
+    ],
+    "id": 14,
+    "x": 411.64285714285717,
+    "y": 455.3191489361704,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Colden",
+    "lat": 53.764,
+    "lon": -2.034,
+    "book": "A National Disgrace",
+    "region": "Calder Valley",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Calder Valley"
+    ],
+    "id": 15,
+    "x": 410.79285714285714,
+    "y": 454.127659574468,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Blackshaw Head",
+    "lat": 53.76,
+    "lon": -2.06,
+    "book": "A National Disgrace",
+    "region": "Calder Valley",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Calder Valley"
+    ],
+    "id": 16,
+    "x": 409.2142857142857,
+    "y": 454.46808510638334,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Jack Bridge",
+    "lat": 53.757,
+    "lon": -2.047,
+    "book": "A National Disgrace",
+    "region": "Calder Valley",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Calder Valley"
+    ],
+    "id": 17,
+    "x": 410.00357142857143,
+    "y": 454.7234042553195,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "The Pennines",
+    "lat": 54.0,
+    "lon": -2.1,
+    "book": "A National Disgrace",
+    "region": "Calder Valley",
+    "kind": "area",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Calder Valley"
+    ],
+    "id": 18,
+    "x": 406.7857142857143,
+    "y": 434.04255319148956,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Leeds",
+    "lat": 53.8008,
+    "lon": -1.5491,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 19,
+    "x": 440.2332142857143,
+    "y": 450.99574468085103,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Temple Newsam",
+    "lat": 53.784,
+    "lon": -1.46,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 20,
+    "x": 445.64285714285717,
+    "y": 452.42553191489395,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Seacroft",
+    "lat": 53.827,
+    "lon": -1.457,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 21,
+    "x": 445.825,
+    "y": 448.7659574468089,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Garforth",
+    "lat": 53.791,
+    "lon": -1.388,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 22,
+    "x": 450.01428571428573,
+    "y": 451.82978723404307,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Morley",
+    "lat": 53.744,
+    "lon": -1.601,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 23,
+    "x": 437.08214285714286,
+    "y": 455.8297872340428,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Bradford",
+    "lat": 53.795,
+    "lon": -1.76,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 24,
+    "x": 427.42857142857144,
+    "y": 451.4893617021277,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Batley",
+    "lat": 53.716,
+    "lon": -1.635,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 25,
+    "x": 435.01785714285717,
+    "y": 458.2127659574469,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Wakefield",
+    "lat": 53.683,
+    "lon": -1.497,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 26,
+    "x": 443.3964285714286,
+    "y": 461.0212765957449,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Featherstone",
+    "lat": 53.676,
+    "lon": -1.355,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 27,
+    "x": 452.0178571428571,
+    "y": 461.6170212765958,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Halifax",
+    "lat": 53.723,
+    "lon": -1.858,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 28,
+    "x": 421.4785714285714,
+    "y": 457.617021276596,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Ilkley",
+    "lat": 53.924,
+    "lon": -1.823,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 29,
+    "x": 423.6035714285714,
+    "y": 440.5106382978726,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Harrogate",
+    "lat": 53.992,
+    "lon": -1.541,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 30,
+    "x": 440.72499999999997,
+    "y": 434.72340425531956,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Sheffield",
+    "lat": 53.381,
+    "lon": -1.47,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 31,
+    "x": 445.0357142857143,
+    "y": 486.7234042553193,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Rotherham",
+    "lat": 53.43,
+    "lon": -1.357,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 32,
+    "x": 451.89642857142854,
+    "y": 482.55319148936195,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Doncaster",
+    "lat": 53.522,
+    "lon": -1.128,
+    "book": "A National Disgrace",
+    "region": "West and South Yorkshire",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "West and South Yorkshire"
+    ],
+    "id": 33,
+    "x": 465.79999999999995,
+    "y": 474.72340425531945,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Filey",
+    "lat": 54.209,
+    "lon": -0.29,
+    "book": "A National Disgrace",
+    "region": "Coast and North East",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Coast and North East"
+    ],
+    "id": 34,
+    "x": 516.6785714285714,
+    "y": 416.2553191489361,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Coble Landing, Filey",
+    "lat": 54.207,
+    "lon": -0.283,
+    "book": "A National Disgrace",
+    "region": "Coast and North East",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Coast and North East"
+    ],
+    "id": 35,
+    "x": 517.1035714285715,
+    "y": 416.4255319148937,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Filey Brigg",
+    "lat": 54.214,
+    "lon": -0.258,
+    "book": "A National Disgrace",
+    "region": "Coast and North East",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Coast and North East"
+    ],
+    "id": 36,
+    "x": 518.6214285714286,
+    "y": 415.82978723404284,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Scarborough",
+    "lat": 54.283,
+    "lon": -0.4,
+    "book": "A National Disgrace",
+    "region": "Coast and North East",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Coast and North East"
+    ],
+    "id": 37,
+    "x": 510.0,
+    "y": 409.9574468085107,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Scarborough General Hospital",
+    "lat": 54.289,
+    "lon": -0.434,
+    "book": "A National Disgrace",
+    "region": "Coast and North East",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Coast and North East"
+    ],
+    "id": 38,
+    "x": 507.9357142857143,
+    "y": 409.44680851063833,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Whitby",
+    "lat": 54.487,
+    "lon": -0.615,
+    "book": "A National Disgrace",
+    "region": "Coast and North East",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Coast and North East"
+    ],
+    "id": 39,
+    "x": 496.94642857142856,
+    "y": 392.5957446808511,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "East Cliff, Whitby",
+    "lat": 54.489,
+    "lon": -0.605,
+    "book": "A National Disgrace",
+    "region": "Coast and North East",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Coast and North East"
+    ],
+    "id": 40,
+    "x": 497.55357142857144,
+    "y": 392.425531914894,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Whitby Abbey",
+    "lat": 54.489,
+    "lon": -0.607,
+    "book": "A National Disgrace",
+    "region": "Coast and North East",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Coast and North East"
+    ],
+    "id": 41,
+    "x": 497.43214285714294,
+    "y": 392.425531914894,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Hull",
+    "lat": 53.746,
+    "lon": -0.336,
+    "book": "A National Disgrace",
+    "region": "Coast and North East",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Coast and North East"
+    ],
+    "id": 42,
+    "x": 513.8857142857142,
+    "y": 455.6595744680851,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "York",
+    "lat": 53.959,
+    "lon": -1.082,
+    "book": "A National Disgrace",
+    "region": "Coast and North East",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Coast and North East"
+    ],
+    "id": 43,
+    "x": 468.59285714285716,
+    "y": 437.53191489361694,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Durham",
+    "lat": 54.776,
+    "lon": -1.576,
+    "book": "A National Disgrace",
+    "region": "Coast and North East",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Coast and North East"
+    ],
+    "id": 44,
+    "x": 438.5999999999999,
+    "y": 367.9999999999999,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Sunderland",
+    "lat": 54.906,
+    "lon": -1.382,
+    "book": "A National Disgrace",
+    "region": "Coast and North East",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Coast and North East"
+    ],
+    "id": 45,
+    "x": 450.37857142857143,
+    "y": 356.9361702127662,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "King's Cross",
+    "lat": 51.531,
+    "lon": -0.124,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 46,
+    "x": 526.7571428571429,
+    "y": 644.1702127659578,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Euston Road",
+    "lat": 51.527,
+    "lon": -0.135,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 47,
+    "x": 526.0892857142857,
+    "y": 644.5106382978724,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Russell Square",
+    "lat": 51.523,
+    "lon": -0.126,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 48,
+    "x": 526.6357142857142,
+    "y": 644.8510638297872,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Great Portland Street",
+    "lat": 51.523,
+    "lon": -0.143,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 49,
+    "x": 525.6035714285714,
+    "y": 644.8510638297872,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Baker Street",
+    "lat": 51.523,
+    "lon": -0.158,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 50,
+    "x": 524.6928571428572,
+    "y": 644.8510638297872,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Regent's Park",
+    "lat": 51.532,
+    "lon": -0.154,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 51,
+    "x": 524.9357142857142,
+    "y": 644.0851063829792,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Covent Garden",
+    "lat": 51.512,
+    "lon": -0.123,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 52,
+    "x": 526.8178571428572,
+    "y": 645.7872340425535,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "London Palladium",
+    "lat": 51.514,
+    "lon": -0.141,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 53,
+    "x": 525.725,
+    "y": 645.6170212765957,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "The Wolseley",
+    "lat": 51.507,
+    "lon": -0.142,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 54,
+    "x": 525.6642857142857,
+    "y": 646.2127659574472,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Pall Mall",
+    "lat": 51.506,
+    "lon": -0.134,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 55,
+    "x": 526.15,
+    "y": 646.2978723404257,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "St James's",
+    "lat": 51.505,
+    "lon": -0.137,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 56,
+    "x": 525.967857142857,
+    "y": 646.3829787234043,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Westminster",
+    "lat": 51.5,
+    "lon": -0.125,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 57,
+    "x": 526.6964285714286,
+    "y": 646.8085106382981,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Westminster Hall",
+    "lat": 51.499,
+    "lon": -0.125,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 58,
+    "x": 526.6964285714286,
+    "y": 646.8936170212766,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Fleet Street",
+    "lat": 51.514,
+    "lon": -0.109,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 59,
+    "x": 527.6678571428571,
+    "y": 645.6170212765957,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "River Thames, London",
+    "lat": 51.503,
+    "lon": -0.12,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "area",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 60,
+    "x": 527.0,
+    "y": 646.5531914893619,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Barnes",
+    "lat": 51.474,
+    "lon": -0.24,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 61,
+    "x": 519.7142857142857,
+    "y": 649.0212765957451,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Walthamstow",
+    "lat": 51.585,
+    "lon": -0.019,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 62,
+    "x": 533.1321428571429,
+    "y": 639.5744680851064,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Croydon",
+    "lat": 51.373,
+    "lon": -0.1,
+    "book": "A National Disgrace",
+    "region": "London",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "London"
+    ],
+    "id": 63,
+    "x": 528.2142857142858,
+    "y": 657.6170212765961,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Blackpool",
+    "lat": 53.817,
+    "lon": -3.05,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 64,
+    "x": 349.1071428571429,
+    "y": 449.6170212765959,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Southport",
+    "lat": 53.648,
+    "lon": -3.006,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 65,
+    "x": 351.77857142857147,
+    "y": 463.9999999999999,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Wolverhampton",
+    "lat": 52.587,
+    "lon": -2.128,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 66,
+    "x": 405.0857142857143,
+    "y": 554.2978723404254,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Leicester Forest East services",
+    "lat": 52.619,
+    "lon": -1.211,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 67,
+    "x": 460.76071428571424,
+    "y": 551.5744680851066,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Swindon",
+    "lat": 51.558,
+    "lon": -1.782,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 68,
+    "x": 426.0928571428571,
+    "y": 641.8723404255321,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Hertford",
+    "lat": 51.796,
+    "lon": -0.078,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 69,
+    "x": 529.5500000000001,
+    "y": 621.617021276596,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Weybridge",
+    "lat": 51.373,
+    "lon": -0.458,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 70,
+    "x": 506.4785714285714,
+    "y": 657.6170212765961,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Rye",
+    "lat": 50.95,
+    "lon": 0.735,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 71,
+    "x": 578.9107142857142,
+    "y": 693.6170212765958,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Canterbury",
+    "lat": 51.28,
+    "lon": 1.078,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 72,
+    "x": 599.7357142857143,
+    "y": 665.5319148936171,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Bournemouth",
+    "lat": 50.72,
+    "lon": -1.88,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 73,
+    "x": 420.14285714285717,
+    "y": 713.1914893617025,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Cardiff",
+    "lat": 51.481,
+    "lon": -3.179,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 74,
+    "x": 341.275,
+    "y": 648.4255319148937,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Llandudno",
+    "lat": 53.324,
+    "lon": -3.829,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "place",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 75,
+    "x": 301.81071428571425,
+    "y": 491.57446808510673,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Lake District",
+    "lat": 54.48,
+    "lon": -3.06,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "area",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 76,
+    "x": 348.49999999999994,
+    "y": 393.19148936170257,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Scotland",
+    "lat": 56.49,
+    "lon": -4.2,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "area",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 77,
+    "x": 279.2857142857143,
+    "y": 222.12765957446808,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Wales",
+    "lat": 52.15,
+    "lon": -3.8,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "area",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 78,
+    "x": 303.5714285714286,
+    "y": 591.489361702128,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Northern Ireland",
+    "lat": 54.65,
+    "lon": -6.65,
+    "book": "A National Disgrace",
+    "region": "Rest of the UK",
+    "kind": "area",
+    "books": [
+      "A National Disgrace"
+    ],
+    "regions": [
+      "Rest of the UK"
+    ],
+    "id": 79,
+    "x": 130.5357142857143,
+    "y": 378.72340425531945,
+    "links": [
+      {
+        "name": "A National Disgrace",
+        "href": "books.html#national-disgrace"
+      }
+    ]
+  },
+  {
+    "name": "Norwich Cathedral",
+    "lat": 52.6319,
+    "lon": 1.3014,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 80,
+    "x": 613.2992857142857,
+    "y": 550.4765957446809,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Cathedral Close",
+    "lat": 52.6316,
+    "lon": 1.302,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 81,
+    "x": 613.3357142857143,
+    "y": 550.5021276595747,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Erpingham Gate",
+    "lat": 52.6313,
+    "lon": 1.301,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 82,
+    "x": 613.275,
+    "y": 550.5276595744681,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Norwich Castle",
+    "lat": 52.6289,
+    "lon": 1.2963,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 83,
+    "x": 612.9896428571429,
+    "y": 550.731914893617,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Jarrolds",
+    "lat": 52.6295,
+    "lon": 1.2972,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 84,
+    "x": 613.0442857142857,
+    "y": 550.68085106383,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Upper St Giles Street",
+    "lat": 52.6297,
+    "lon": 1.288,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 85,
+    "x": 612.4857142857143,
+    "y": 550.6638297872342,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Palace Street",
+    "lat": 52.6325,
+    "lon": 1.299,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 86,
+    "x": 613.1535714285714,
+    "y": 550.4255319148938,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Lower Goat Lane",
+    "lat": 52.6292,
+    "lon": 1.293,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 87,
+    "x": 612.7892857142857,
+    "y": 550.7063829787238,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "London Street, Norwich",
+    "lat": 52.6293,
+    "lon": 1.295,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 88,
+    "x": 612.9107142857142,
+    "y": 550.6978723404256,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Prince of Wales Road",
+    "lat": 52.6293,
+    "lon": 1.306,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 89,
+    "x": 613.5785714285714,
+    "y": 550.6978723404256,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Norwich Lanes",
+    "lat": 52.629,
+    "lon": 1.29,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "area",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 90,
+    "x": 612.6071428571428,
+    "y": 550.7234042553196,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Norwich Market",
+    "lat": 52.6283,
+    "lon": 1.2919,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 91,
+    "x": 612.7225,
+    "y": 550.7829787234042,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "University of East Anglia",
+    "lat": 52.622,
+    "lon": 1.241,
+    "book": "Another Life",
+    "region": "Norwich",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "Norwich"
+    ],
+    "id": 92,
+    "x": 609.6321428571429,
+    "y": 551.3191489361704,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Cromer",
+    "lat": 52.931,
+    "lon": 1.301,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 93,
+    "x": 613.275,
+    "y": 525.0212765957451,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Sheringham",
+    "lat": 52.942,
+    "lon": 1.21,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 94,
+    "x": 607.75,
+    "y": 524.0851063829789,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Weybourne",
+    "lat": 52.945,
+    "lon": 1.139,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 95,
+    "x": 603.4392857142857,
+    "y": 523.8297872340428,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Cley next the Sea",
+    "lat": 52.951,
+    "lon": 1.044,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 96,
+    "x": 597.6714285714286,
+    "y": 523.3191489361703,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Blakeney",
+    "lat": 52.956,
+    "lon": 1.021,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 97,
+    "x": 596.2750000000001,
+    "y": 522.8936170212766,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Wells-next-the-Sea",
+    "lat": 52.955,
+    "lon": 0.852,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 98,
+    "x": 586.0142857142857,
+    "y": 522.9787234042557,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Holkham Beach",
+    "lat": 52.974,
+    "lon": 0.807,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 99,
+    "x": 583.2821428571428,
+    "y": 521.36170212766,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Holt",
+    "lat": 52.906,
+    "lon": 1.092,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 100,
+    "x": 600.5857142857143,
+    "y": 527.148936170213,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Aylmerton",
+    "lat": 52.919,
+    "lon": 1.244,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 101,
+    "x": 609.8142857142857,
+    "y": 526.0425531914899,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Fakenham",
+    "lat": 52.83,
+    "lon": 0.848,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 102,
+    "x": 585.7714285714286,
+    "y": 533.617021276596,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Little Walsingham",
+    "lat": 52.895,
+    "lon": 0.873,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 103,
+    "x": 587.2892857142857,
+    "y": 528.0851063829787,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "Happisburgh",
+    "lat": 52.825,
+    "lon": 1.534,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "place",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 104,
+    "x": 627.4214285714286,
+    "y": 534.0425531914893,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  },
+  {
+    "name": "North Sea",
+    "lat": 53.15,
+    "lon": 1.8,
+    "book": "Another Life",
+    "region": "North Norfolk coast",
+    "kind": "area",
+    "books": [
+      "Another Life"
+    ],
+    "regions": [
+      "North Norfolk coast"
+    ],
+    "id": 105,
+    "x": 643.5714285714287,
+    "y": 506.3829787234046,
+    "links": [
+      {
+        "name": "Another Life",
+        "href": "books.html#another-life"
+      }
+    ]
+  }
+]
