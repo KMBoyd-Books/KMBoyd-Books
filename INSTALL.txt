@@ -1,1 +1,1 @@
-Replace british.html in your website folder and add glossary.html beside it. Keep your existing style.css and other files unchanged. Open british.html and select Search the British glossary.
+Replace british.html and glossary.html in your website folder. The glossary button now appears inside the Mind the Spelling panel. Other website files remain unchanged.
