@@ -8,3 +8,11 @@
 /* Contact page: centre the introduction and contact buttons as a group. */
 .page .panel:has(a[href^="mailto:"]){text-align:center}
 .page .panel:has(a[href^="mailto:"]) .button{margin:10px 7px 5px}
+
+/* Explicit page-specific layout corrections. */
+.reading-journey{width:100%;max-width:none}
+.reading-journey p{width:100%;max-width:none;margin-right:0}
+.contact-panel{text-align:center}
+.contact-panel .contact-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin:18px auto 0}
+.contact-panel .contact-actions .button{margin:0}
+@media(max-width:650px){.contact-panel .contact-actions{flex-direction:column}.contact-panel .contact-actions .button{max-width:100%}}
