@@ -1,1 +1,0 @@
-Replace british.html and glossary.html in your website folder. The glossary button now appears inside the Mind the Spelling panel. Other website files remain unchanged.
