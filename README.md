@@ -1,3 +1,3 @@
 ## Hi there 👋
 
-I’m currently working on my personal Website as an Author. I’m learning on how to write HTML.
+I’m currently working on my personal Website as an Author and I’m learning how to write HTML.
