@@ -1,0 +1,9 @@
+K.M. Boyd SEO update
+
+Upload these eight HTML files plus sitemap.xml and robots.txt to the ROOT of your existing GitHub repository. Replace matching files, but DO NOT delete other files.
+
+Retain existing style.css, reading.html, artwork and other files. They were not all included in your upload, so this is a targeted SEO patch rather than a complete site replacement.
+
+Changes: unique SEO titles and descriptions, canonical URLs, social previews, structured author and book data, robots.txt and sitemap.xml. Corrected book cover image paths from covers/ to repository root. Existing content and scripts preserved.
+
+Check the live homepage, book covers, map, glossary and interactive cards after uploading. Add reading.html to the sitemap after updating its metadata. Then submit sitemap.xml to Google Search Console and Bing Webmaster Tools. Rankings are not guaranteed.
